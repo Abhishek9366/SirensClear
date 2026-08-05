@@ -1,4 +1,4 @@
-# 🚨 SirensClear
+#  SirensClear
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 📌 Overview
+##  Overview
 
 **SirensClear** is an AI-assisted emergency response decision-support platform designed to help emergency command centers process incidents faster and make better dispatch decisions.
 
@@ -20,22 +20,22 @@ The system transforms unstructured emergency reports into structured incident in
 
 SirensClear combines:
 
-- 🧠 AI-assisted incident analysis
-- ⚠️ Hazard intelligence
-- ✅ Multi-source verification
-- 🚑 Intelligent ambulance recommendation
-- 🏥 Capacity-aware hospital selection
-- 🧑‍✈️ Human-in-the-loop dispatch
-- 🗺️ Interactive emergency mapping
-- 📡 Supabase Realtime synchronization
-- 🔐 Role-based authentication
-- 🚑 Dedicated ambulance responder portal
+-  AI-assisted incident analysis
+-  Hazard intelligence
+- Multi-source verification
+-  Intelligent ambulance recommendation
+-  Capacity-aware hospital selection
+-  Human-in-the-loop dispatch
+-  Interactive emergency mapping
+- Supabase Realtime synchronization
+-  Role-based authentication
+-  Dedicated ambulance responder portal
 
 ---
 
-## 🌐 Live Application
+##  Live Application
 
-### 🚀 Production
+###  Production
 
 **SirensClear:**  
 https://sirens-clear.vercel.app
@@ -43,7 +43,7 @@ https://sirens-clear.vercel.app
 
 ---
 
-## 🔑 Demo Access
+##  Demo Access
 
 SirensClear uses **Supabase Authentication** and database-backed role-based access control.
 
@@ -66,7 +66,7 @@ Ambulance users are automatically redirected to:
 
 ---
 
-# 🎯 Problem Statement
+#  Problem Statement
 
 Emergency response systems often operate with fragmented information.
 
